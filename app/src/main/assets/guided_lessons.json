@@ -1,0 +1,616 @@
+{
+  "lessons": [
+    {
+      "id": "basic_01_polite_requests",
+      "level": "Basic",
+      "topic": "Daily Life",
+      "title": "Polite Requests (Can I / Could I)",
+      "subtitle": "Ask for things politely instead of sounding abrupt",
+      "male_name": "Neel",
+      "male_voice": "Puck",
+      "female_name": "Tara",
+      "female_voice": "Kore",
+      "related_roleplay_id": "rp_day_cafe_01",
+      "concepts": [
+        {
+          "rule_title": "Use 'Can I have...' for ordering",
+          "pattern": "Can I have + [item] + , please?",
+          "explanation_mr": "दुकान किंवा कॅफेमध्ये काही मागताना 'Give me' ऐवजी 'Can I have..., please?' वापरणे जास्त नम्र वाटते.",
+          "explanation_hi": "दुकान या कैफ़े में कुछ माँगते समय 'Give me' की जगह 'Can I have..., please?' ज़्यादा विनम्र लगता है।",
+          "explanation_en": "Use 'Can I have...' instead of 'Give me...' when asking for something politely.",
+          "example_en": "Can I have a glass of water, please?",
+          "avoid_en": "Give me one water."
+        },
+        {
+          "rule_title": "Use 'Could you...' to ask someone for help",
+          "pattern": "Could you + [action] + , please?",
+          "explanation_mr": "समोरच्या व्यक्तीला काही मदत करायला सांगताना 'Could you' वापरतात.",
+          "explanation_hi": "किसी से मदद या कोई काम करने को कहने के लिए 'Could you' का इस्तेमाल करें।",
+          "explanation_en": "'Could you...' is a polite way to ask someone to do something for you.",
+          "example_en": "Could you pack this parcel, please?",
+          "avoid_en": "You pack this parcel."
+        }
+      ],
+      "dialogue": [
+        { "speaker": "F", "en": "Good morning! What would you like today?", "mr": "शुभ प्रभात! तुम्हाला आज काय हवे आहे?", "hi": "सुप्रभात! आज आपको क्या चाहिए?", "note_mr": "'What would you like?' म्हणजे 'तुम्हाला काय घ्यायला आवडेल?'", "note_hi": "'What would you like?' का मतलब है 'आप क्या लेना चाहेंगे?'", "note_en": "Polite way servers ask for your order." },
+        { "speaker": "M", "en": "Can I have a hot coffee, please?", "mr": "मला एक गरम कॉफी मिळेल का?", "hi": "क्या मुझे एक गरम कॉफ़ी मिल सकती है?", "note_mr": "'Can I have' आणि शेवटी 'please' वापरून नम्रपणे ऑर्डर दिली.", "note_hi": "'Can I have' और 'please' से ऑर्डर विनम्र बनता है।", "note_en": "Polite request using 'Can I have' + 'please'." },
+        { "speaker": "F", "en": "Sure! Would you like anything to eat with it?", "mr": "नक्कीच! त्यासोबत खायला काही हवे का?", "hi": "ज़रूर! क्या इसके साथ खाने के लिए कुछ चाहिए?", "note_mr": "कॉफीसोबत दुसरी वस्तू विचारण्यासाठी 'with it' वापरले.", "note_hi": "कॉफ़ी के साथ कुछ और पूछने के लिए 'with it' लगाया।", "note_en": "'With it' refers back to the coffee." },
+        { "speaker": "M", "en": "Could you give me a veg sandwich as well?", "mr": "कृपया मला एक व्हेज सँडविचही द्याल का?", "hi": "क्या आप मुझे एक वेज सैंडविच भी दे सकते हैं?", "note_mr": "'as well' म्हणजे 'सुद्धा / यासोबत'.", "note_hi": "'as well' का मतलब है 'भी / इसके साथ'।", "note_en": "'As well' means 'also' at the end of a sentence." },
+        { "speaker": "F", "en": "Of course. Your total is 180 rupees.", "mr": "हो नक्की. तुमचे एकूण १८० रुपये झाले.", "hi": "बिल्कुल। आपका कुल बिल 180 रुपये हुआ।", "note_mr": "एकूण बिलासाठी 'Your total is...' म्हणतात.", "note_hi": "कुल बिल बताने के लिए 'Your total is...' बोलते हैं।", "note_en": "'Your total is...' states the final price." }
+      ]
+    },
+    {
+      "id": "basic_02_self_intro",
+      "level": "Basic",
+      "topic": "Daily Life",
+      "title": "Introducing Yourself Clearly",
+      "subtitle": "Share your name, city, and work without translating word-for-word",
+      "male_name": "Arjun",
+      "male_voice": "Charon",
+      "female_name": "Meera",
+      "female_voice": "Aoede",
+      "related_roleplay_id": "rp_int_hr_01",
+      "concepts": [
+        {
+          "rule_title": "Never say 'Myself [Name]'",
+          "pattern": "I am [Name] / My name is [Name].",
+          "explanation_mr": "अनेकदा आपण 'Myself Rohit' म्हणतो, पण इंग्रजीत ते चुकीचे असते. नेहमी 'I am...' किंवा 'My name is...' म्हणा.",
+          "explanation_hi": "अक्सर लोग 'Myself Rohit' कहते हैं, जो गलत है। हमेशा 'I am...' या 'My name is...' बोलें।",
+          "explanation_en": "Avoid 'Myself [Name]'. Always use 'I am [Name]' or 'My name is [Name]'.",
+          "example_en": "Hi, I am Arjun from Pune.",
+          "avoid_en": "Myself Arjun from Pune."
+        },
+        {
+          "rule_title": "Talking about your work",
+          "pattern": "I work as a [role] at [company].",
+          "explanation_mr": "तुमचे काम सांगताना 'I am doing job' ऐवजी 'I work as a...' वापरा.",
+          "explanation_hi": "अपना काम बताते समय 'I am doing job' की जगह 'I work as a...' बोलें।",
+          "explanation_en": "Use 'I work as a...' or 'I work in...' to describe your job.",
+          "example_en": "I work as a sales coordinator.",
+          "avoid_en": "I am doing job in sales."
+        }
+      ],
+      "dialogue": [
+        { "speaker": "F", "en": "Hi! I don't think we've met. I am Meera.", "mr": "हाय! आपण आधी भेटलो नसावेत. मी मीरा.", "hi": "हाय! शायद हम पहले नहीं मिले। मैं मीरा हूँ।", "note_mr": "पहिल्यांदा भेटताना स्वतःचे नाव सांगण्याचा सोपा मार्ग.", "note_hi": "पहली बार मिलने पर अपना परिचय देने का आसान तरीका।", "note_en": "Natural icebreaker when meeting someone new." },
+        { "speaker": "M", "en": "Nice to meet you, Meera. My name is Arjun.", "mr": "तुम्हाला भेटून आनंद झाला, मीरा. माझे नाव अर्जुन आहे.", "hi": "आपसे मिलकर अच्छा लगा, मीरा। मेरा नाम अर्जुन है।", "note_mr": "'Myself Arjun' ऐवजी 'My name is Arjun' वापरले.", "note_hi": "'Myself Arjun' की जगह 'My name is Arjun' का सही प्रयोग।", "note_en": "Correct and polite name introduction." },
+        { "speaker": "F", "en": "Where are you from, Arjun?", "mr": "अर्जुन, तुम्ही कुठचे आहात?", "hi": "अर्जुन, आप कहाँ से हैं?", "note_mr": "गाव किंवा शहर विचारण्यासाठी 'Where are you from?' वापरतात.", "note_hi": "शहर या जगह पूछने के लिए 'Where are you from?' बोलते हैं।", "note_en": "Standard question for someone's hometown." },
+        { "speaker": "M", "en": "I am from Nashik, and I work as an office executive here.", "mr": "मी नाशिकचा आहे आणि इथे ऑफिस एक्झिक्युटिव्ह म्हणून काम करतो.", "hi": "मैं नाशिक से हूँ और यहाँ ऑफिस एग्ज़ीक्यूटिव के रूप में काम करता हूँ।", "note_mr": "'I am from...' आणि 'I work as an...' एकाच वाक्यात जोडले.", "note_hi": "'I am from...' और 'I work as an...' को 'and' से जोड़ा।", "note_en": "Combine origin and job smoothly with 'and'." }
+      ]
+    },
+    {
+      "id": "basic_03_simple_present",
+      "level": "Basic",
+      "topic": "Grammar",
+      "title": "Daily Routine (Simple Present)",
+      "subtitle": "When to add '-s' with he/she and talk about habits",
+      "male_name": "Neel",
+      "male_voice": "Puck",
+      "female_name": "Tara",
+      "female_voice": "Kore",
+      "concepts": [
+        {
+          "rule_title": "No '-ing' for daily habits",
+          "pattern": "I + [base verb] every day.",
+          "explanation_mr": "रोजच्या सवयी सांगताना 'I am waking up' म्हणू नका; 'I wake up' म्हणा.",
+          "explanation_hi": "रोज़ की आदत बताते समय 'I am waking up' न कहें; 'I wake up' बोलें।",
+          "explanation_en": "Use simple present ('I wake up'), not '-ing', for daily routines.",
+          "example_en": "I wake up at 7 AM every day.",
+          "avoid_en": "I am waking up at 7 AM daily."
+        },
+        {
+          "rule_title": "Add '-s' for He / She / It",
+          "pattern": "He / She + [verb + s]",
+          "explanation_mr": "जेव्हा आपण एका व्यक्तीबद्दल (He/She) बोलतो, तेव्हा क्रियापदाला 's' लागतो (उदा. works, cooks).",
+          "explanation_hi": "जब हम किसी एक व्यक्ति (He/She) की बात करते हैं, तो क्रिया में 's' लगता है (जैसे works, cooks)।",
+          "explanation_en": "Always add -s or -es to the verb for singular third person (he/she/it).",
+          "example_en": "My sister goes to college by bus.",
+          "avoid_en": "My sister go to college by bus."
+        }
+      ],
+      "dialogue": [
+        { "speaker": "F", "en": "What time do you usually start your day?", "mr": "तुमचा दिवस साधारणपणे किती वाजता सुरू होतो?", "hi": "आपका दिन आमतौर पर कितने बजे शुरू होता है?", "note_mr": "नेहमीची सवय विचारण्यासाठी 'do you usually...' वापरले.", "note_hi": "रोज़ की आदत पूछने के लिए 'do you usually...' का उपयोग किया।", "note_en": "'Usually' signals a regular habit." },
+        { "speaker": "M", "en": "I wake up at 6:30 AM and go for a quick walk.", "mr": "मी सकाळी ६:३० ला उठतो आणि थोडा चालायला जातो.", "hi": "मैं सुबह 6:30 बजे उठता हूँ और थोड़ी देर टहलने जाता हूँ।", "note_mr": "'I' सोबत फक्त मूळ क्रियापद (wake, go) वापरले.", "note_hi": "'I' के साथ मूल क्रिया (wake, go) बिना 's' के आती है।", "note_en": "First person 'I' uses base verb without '-s'." },
+        { "speaker": "F", "en": "Nice! Does your brother join you too?", "mr": "छान! तुमचा भाऊ पण सोबत येतो का?", "hi": "बढ़िया! क्या आपका भाई भी साथ चलता है?", "note_mr": "He/brother साठी प्रश्न विचारताना 'Do' नाही तर 'Does' वापरतात.", "note_hi": "He/brother के साथ सवाल पूछने के लिए 'Does' का उपयोग होता है।", "note_en": "Use 'Does' in questions about he/she." },
+        { "speaker": "M", "en": "No, he wakes up late because he works the night shift.", "mr": "नाही, तो उशिरा उठतो कारण तो नाईट शिफ्टमध्ये काम करतो.", "hi": "नहीं, वह देर से उठता है क्योंकि वह नाइट शिफ्ट में काम करता है।", "note_mr": "'he' मुळे 'wakes' आणि 'works' ला 's' लागला!", "note_hi": "'he' की वजह से 'wakes' और 'works' में 's' लगा है।", "note_en": "Notice '-s' on both 'wakes' and 'works' with 'he'." }
+      ]
+    },
+    {
+      "id": "basic_04_past_yesterday",
+      "level": "Basic",
+      "topic": "Grammar",
+      "title": "Talking About Yesterday (Past Tense)",
+      "subtitle": "Avoid 'did + past verb' and speak smoothly about yesterday",
+      "male_name": "Arjun",
+      "male_voice": "Charon",
+      "female_name": "Tara",
+      "female_voice": "Kore",
+      "concepts": [
+        {
+          "rule_title": "Use Past Verb for finished actions",
+          "pattern": "Subject + [V2 past verb] + yesterday.",
+          "explanation_mr": "भूतकाळातील घटना सांगताना क्रियापदाचे दुसरे रूप (went, met, bought) वापरा.",
+          "explanation_hi": "बीते समय की बात बताने के लिए क्रिया का दूसरा रूप (went, met, bought) इस्तेमाल करें।",
+          "explanation_en": "Use the past form (went, saw, ate) for finished events in the past.",
+          "example_en": "I went to the market yesterday.",
+          "avoid_en": "I go to market yesterday."
+        },
+        {
+          "rule_title": "With 'Did / Didn't', use the base verb",
+          "pattern": "Did you [base verb]? / I didn't [base verb].",
+          "explanation_mr": "'Did' किंवा 'Didn't' वापरल्यावर क्रियापदाचे मूळ रूप (go, see) येते—'didn't went' म्हणू नका.",
+          "explanation_hi": "'Did' या 'Didn't' के साथ हमेशा क्रिया का पहला रूप (go, see) आता है—'didn't went' गलत है।",
+          "explanation_en": "After 'did' or 'didn't', always return to the base verb.",
+          "example_en": "I didn't see him at the office.",
+          "avoid_en": "I didn't saw him at the office."
+        }
+      ],
+      "dialogue": [
+        { "speaker": "F", "en": "Hey Arjun, how was your Sunday?", "mr": "अर्जुन, तुझा रविवार कसा गेला?", "hi": "अर्जुन, तुम्हारा रविवार कैसा रहा?", "note_mr": "भूतकाळाबद्दल विचारताना 'is' ऐवजी 'was' वापरतात.", "note_hi": "बीते दिन के बारे में पूछने के लिए 'is' की जगह 'was' आता है।", "note_en": "'How was...' asks about a finished day/event." },
+        { "speaker": "M", "en": "It was great! I visited my cousin and ate homemade biryani.", "mr": "खूप छान! मी माझ्या चुलत भावाला भेटलो आणि घरची बिर्याणी खाल्ली.", "hi": "बहुत बढ़िया! मैं अपने कज़िन से मिला और घर की बनी बिरयानी खाई।", "note_mr": "'visited' आणि 'ate' ही भूतकाळाची रूपे आहेत.", "note_hi": "'visited' और 'ate' भूतकाल (past tense) की क्रियाएँ हैं।", "note_en": "Both 'visited' and 'ate' are V2 past forms." },
+        { "speaker": "F", "en": "Sounds delicious! Did you watch the cricket match too?", "mr": "मस्तच! तू क्रिकेट मॅचही पाहिलीस का?", "hi": "सुनकर ही अच्छा लगा! क्या तुमने क्रिकेट मैच भी देखा?", "note_mr": "'Did you' नंतर 'watched' नाही तर मूळ रूप 'watch' वापरले.", "note_hi": "'Did you' के बाद 'watched' नहीं, मूल रूप 'watch' आया।", "note_en": "'Did you watch' (not 'watched')." },
+        { "speaker": "M", "en": "No, I didn't get time, so I watched the highlights this morning.", "mr": "नाही, मला वेळ मिळाला नाही, म्हणून आज सकाळी हायलाइट्स पाहिले.", "hi": "नहीं, मुझे समय नहीं मिला, इसलिए आज सुबह हाइलाइट्स देखे।", "note_mr": "'didn't get' (मूळ रूप), आणि नंतर 'watched' (भूतकाळ).", "note_hi": "'didn't get' (मूल रूप), फिर 'watched' (भूतकाल)।", "note_en": "Great contrast: 'didn't get' vs 'watched'." }
+      ]
+    },
+    {
+      "id": "basic_05_asking_price",
+      "level": "Basic",
+      "topic": "Daily Life",
+      "title": "Shopping & Asking Prices",
+      "subtitle": "Compare items, ask rates, and bargain politely",
+      "male_name": "Neel",
+      "male_voice": "Puck",
+      "female_name": "Meera",
+      "female_voice": "Aoede",
+      "related_roleplay_id": "rp_day_market_01",
+      "concepts": [
+        {
+          "rule_title": "'How much' vs 'How many'",
+          "pattern": "How much is this? / How many do you want?",
+          "explanation_mr": "किंमत विचारण्यासाठी नेहमी 'How much' वापरतात; संख्या मोजण्यासाठी 'How many' वापरतात.",
+          "explanation_hi": "कीमत पूछने के लिए हमेशा 'How much' और गिनती पूछने के लिए 'How many' इस्तेमाल करें।",
+          "explanation_en": "Use 'How much' for price and 'How many' for countable quantities.",
+          "example_en": "How much is one kilo of mangoes?",
+          "avoid_en": "How many price for mangoes?"
+        },
+        {
+          "rule_title": "Singular 'this' vs Plural 'these'",
+          "pattern": "How much is this? / How much are these?",
+          "explanation_mr": "एका वस्तूसाठी 'this is', आणि एकापेक्षा जास्त वस्तूंसाठी 'these are' वापरा.",
+          "explanation_hi": "एक चीज़ के लिए 'this is', और एक से ज़्यादा चीज़ों के लिए 'these are' बोलें।",
+          "explanation_en": "Match 'this + is' (singular) and 'these + are' (plural).",
+          "example_en": "How much are these apples?",
+          "avoid_en": "How much is these apples?"
+        }
+      ],
+      "dialogue": [
+        { "speaker": "M", "en": "Excuse me, how much are these Alphonso mangoes?", "mr": "माफ करा, हे हापूस आंबे कितीला आहेत?", "hi": "सुनिए, ये अल्फांसो आम कितने के हैं?", "note_mr": "अनेक आंब्यांबद्दल विचारताना 'are these' वापरले.", "note_hi": "कई आमों के लिए 'are these' का सही इस्तेमाल।", "note_en": "Plural 'mangoes' pairs with 'are these'." },
+        { "speaker": "F", "en": "They are 600 rupees per dozen, very sweet and fresh.", "mr": "ते ६०० रुपये डझन आहेत, खूप गोड आणि ताजे आहेत.", "hi": "ये 600 रुपये दर्जन हैं, बहुत मीठे और ताज़ा हैं।", "note_mr": "दर सांगण्यासाठी 'per dozen' किंवा 'a kilo' म्हणतात.", "note_hi": "भाव बताने के लिए 'per dozen' या 'a kilo' कहते हैं।", "note_en": "'Per dozen' indicates the unit rate." },
+        { "speaker": "M", "en": "Can you give a small discount if I take two dozen?", "mr": "मी दोन डझन घेतले तर थोडी सूट मिळेल का?", "hi": "अगर मैं दो दर्जन लूँ तो क्या थोड़ी छूट मिलेगी?", "note_mr": "'if I take...' वापरून सवलत मागितली.", "note_hi": "'if I take...' से विनम्रता से मोलभाव किया।", "note_en": "Polite conditional bargaining phrase." },
+        { "speaker": "F", "en": "Okay, you can pay 1100 rupees for two dozen.", "mr": "ठीक आहे, दोन डझनांचे ११०० रुपये द्या.", "hi": "ठीक है, आप दो दर्जन के 1100 रुपये दे दीजिए।", "note_mr": "समोरचा दर मान्य झाल्यावर 'you can pay...' वापरतात.", "note_hi": "दाम तय होने पर 'you can pay...' सरल और स्पष्ट है।", "note_en": "Clear final agreement on price." }
+      ]
+    },
+    {
+      "id": "basic_06_there_is_are",
+      "level": "Basic",
+      "topic": "Grammar",
+      "title": "Describing Places (There is / There are)",
+      "subtitle": "Talk about rooms, facilities, and surroundings accurately",
+      "male_name": "Arjun",
+      "male_voice": "Charon",
+      "female_name": "Tara",
+      "female_voice": "Kore",
+      "related_roleplay_id": "rp_day_hotel_01",
+      "concepts": [
+        {
+          "rule_title": "Use 'There is' (1) vs 'There are' (2+)",
+          "pattern": "There is a [singular] / There are [plural]",
+          "explanation_mr": "एखादी वस्तू तिथे आहे हे सांगताना 'There is' (एक) किंवा 'There are' (अनेक) वापरा.",
+          "explanation_hi": "किसी जगह पर कुछ मौजूद होने की बात 'There is' (एक) या 'There are' (कई) से करें।",
+          "explanation_en": "Use 'There is' for one item and 'There are' for two or more.",
+          "example_en": "There is a pharmacy near the hotel.",
+          "avoid_en": "Near hotel one pharmacy is there."
+        }
+      ],
+      "dialogue": [
+        { "speaker": "F", "en": "Welcome to our hotel! Do you need any help with the area?", "mr": "आमच्या हॉटेलमध्ये स्वागत आहे! आजूबाजूच्या परिसराबद्दल काही मदत हवी का?", "hi": "हमारे होटल में स्वागत है! क्या आपको आसपास की जगहों की जानकारी चाहिए?", "note_mr": "मदत देण्यासाठी 'Do you need any help with...?' वापरले.", "note_hi": "मदद ऑफर करने के लिए 'Do you need any help with...?' बोलें।", "note_en": "Friendly hospitality offer." },
+        { "speaker": "M", "en": "Yes, is there an ATM near the hotel?", "mr": "हो, हॉटेलजवळ एटीएम आहे का?", "hi": "हाँ, क्या होटल के पास कोई एटीएम है?", "note_mr": "प्रश्न विचारताना 'Is there...' पुढे येते.", "note_hi": "सवाल पूछने के लिए 'Is there...' पहले आता है।", "note_en": "Question form: 'Is there a/an...'." },
+        { "speaker": "F", "en": "Yes, there is an ATM right next to the main gate.", "mr": "हो, मुख्य गेटच्या अगदी शेजारीच एक एटीएम आहे.", "hi": "हाँ, मुख्य गेट के बिल्कुल बगल में एक एटीएम है।", "note_mr": "'right next to' म्हणजे 'अगदी शेजारी'.", "note_hi": "'right next to' का मतलब 'बिल्कुल बगल में'।", "note_en": "'Right next to' gives a clear location." },
+        { "speaker": "M", "en": "Great! Are there any good restaurants nearby?", "mr": "छान! जवळपास काही चांगली हॉटेल्स/रेस्टॉरंट्स आहेत का?", "hi": "बढ़िया! क्या आसपास कोई अच्छे रेस्टोरेंट हैं?", "note_mr": "अनेक रेस्टॉरंट्सबद्दल विचारताना 'Are there...' वापरले.", "note_hi": "एक से ज़्यादा जगहों के लिए 'Are there...' का प्रयोग किया।", "note_en": "Plural question: 'Are there any...'." }
+      ]
+    },
+    {
+      "id": "basic_07_directions",
+      "level": "Basic",
+      "topic": "Daily Life",
+      "title": "Asking & Giving Directions",
+      "subtitle": "Navigate stations, offices, and streets confidently",
+      "male_name": "Neel",
+      "male_voice": "Puck",
+      "female_name": "Meera",
+      "female_voice": "Aoede",
+      "concepts": [
+        {
+          "rule_title": "Ask politely with 'Could you tell me...'",
+          "pattern": "Excuse me, how do I get to [place]?",
+          "explanation_mr": "रस्ता विचारताना 'Excuse me' ने सुरुवात करा आणि 'how do I get to...' वापरा.",
+          "explanation_hi": "रास्ता पूछते समय 'Excuse me' से शुरू करें और 'how do I get to...' पूछें।",
+          "explanation_en": "Start with 'Excuse me' and ask 'How do I get to [place]?'",
+          "example_en": "Excuse me, how do I get to the metro station?",
+          "avoid_en": "Tell me metro station where."
+        }
+      ],
+      "dialogue": [
+        { "speaker": "M", "en": "Excuse me, how do I get to the railway station from here?", "mr": "माफ करा, इथून रेल्वे स्टेशनला कसे जायचे?", "hi": "माफ़ कीजिए, यहाँ से रेलवे स्टेशन कैसे जाएँ?", "note_mr": "अनपेक्षित व्यक्तीशी बोलताना 'Excuse me' ने सुरू करणे चांगले.", "note_hi": "अनजान व्यक्ति से बात 'Excuse me' से शुरू करें।", "note_en": "Polite opener for strangers." },
+        { "speaker": "F", "en": "Walk straight for two minutes, then turn left at the signal.", "mr": "दोन मिनिटे सरळ चाला, मग सिग्नलवर डावीकडे वळा.", "hi": "दो मिनट सीधे चलिए, फिर सिग्नल पर बाएँ मुड़ जाइए।", "note_mr": "'Walk straight' (सरळ चाला) आणि 'turn left' (डावीकडे वळा).", "note_hi": "'Walk straight' और 'turn left' दिशा बताने के मुख्य शब्द हैं।", "note_en": "Core direction phrases: 'walk straight', 'turn left'." },
+        { "speaker": "M", "en": "Is it within walking distance?", "mr": "ते चालत जाण्याइतके जवळ आहे का?", "hi": "क्या यह पैदल जाने की दूरी पर है?", "note_mr": "'walking distance' म्हणजे चालत जाण्याजोगे अंतर.", "note_hi": "'walking distance' का मतलब पैदल चलने लायक दूरी।", "note_en": "Useful phrase to check if you need an auto/cab." },
+        { "speaker": "F", "en": "Yes, it will take you only five minutes on foot.", "mr": "हो, पायी जायला फक्त पाच मिनिटे लागतील.", "hi": "हाँ, पैदल जाने में आपको सिर्फ़ पाँच मिनट लगेंगे।", "note_mr": "'on foot' म्हणजे 'पायी / चालत'.", "note_hi": "'on foot' का मतलब 'पैदल'।", "note_en": "Always say 'on foot', never 'by walk'." }
+      ]
+    },
+    {
+      "id": "basic_08_health_clinic",
+      "level": "Basic",
+      "topic": "Daily Life",
+      "title": "At the Clinic (Since vs For)",
+      "subtitle": "Explain symptoms and how long you've been unwell",
+      "male_name": "Arjun",
+      "male_voice": "Charon",
+      "female_name": "Tara",
+      "female_voice": "Kore",
+      "related_roleplay_id": "rp_day_clinic_01",
+      "concepts": [
+        {
+          "rule_title": "'Since' (starting point) vs 'For' (duration)",
+          "pattern": "since [day/time]  vs.  for [2 days/hours]",
+          "explanation_mr": "कधीपासून सुरू झाले (उदा. कालपासून) यासाठी 'since', आणि किती दिवस (उदा. २ दिवसांपासून) यासाठी 'for' वापरा.",
+          "explanation_hi": "कब से शुरू हुआ (जैसे कल से) के लिए 'since', और कितनी अवधि (जैसे 2 दिन से) के लिए 'for' लगाएँ।",
+          "explanation_en": "Use 'since' with a start point (since Monday) and 'for' with a duration (for 3 days).",
+          "example_en": "I have had a cough for three days.",
+          "avoid_en": "I am having cough since three days."
+        }
+      ],
+      "dialogue": [
+        { "speaker": "F", "en": "Hello Arjun, what seems to be the trouble today?", "mr": "हॅलो अर्जुन, आज काय त्रास होत आहे?", "hi": "हेलो अर्जुन, आज क्या तकलीफ़ है?", "note_mr": "डॉक्टर लक्षणे विचारताना हा प्रश्न विचारतात.", "note_hi": "डॉक्टर लक्षण पूछने के लिए यह वाक्य बोलते हैं।", "note_en": "Common doctor greeting." },
+        { "speaker": "M", "en": "I have had a sore throat and fever since Tuesday.", "mr": "मला मंगळवारपासून घसा दुखत आहे आणि ताप आहे.", "hi": "मुझे मंगलवार से गले में दर्द और बुखार है।", "note_mr": "'Tuesday' हा निश्चित दिवस असल्यामुळे 'since' वापरले.", "note_hi": "'Tuesday' एक निश्चित दिन है, इसलिए 'since' लगाया।", "note_en": "'Since Tuesday' marks the exact start day." },
+        { "speaker": "F", "en": "Take these tablets twice a day after meals for three days.", "mr": "या गोळ्या तीन दिवस जेवणानंतर दिवसातून दोनदा घ्या.", "hi": "ये गोलियाँ तीन दिन तक खाने के बाद दिन में दो बार लें।", "note_mr": "'three days' हा कालावधी असल्यामुळे 'for' वापरले.", "note_hi": "'three days' अवधि है, इसलिए 'for' लगा।", "note_en": "'For three days' marks duration." },
+        { "speaker": "M", "en": "Thank you, Doctor. Should I avoid cold drinks?", "mr": "धन्यवाद डॉक्टर. मी थंड पेये टाळावीत का?", "hi": "धन्यवाद डॉक्टर। क्या मुझे ठंडी चीज़ें नहीं पीनी चाहिए?", "note_mr": "सल्ला विचारताना 'Should I...' वापरतात.", "note_hi": "सलाह पूछने के लिए 'Should I...' बोलें।", "note_en": "'Should I...' asks for medical advice." }
+      ]
+    },
+    {
+      "id": "basic_09_articles_a_an_the",
+      "level": "Basic",
+      "topic": "Grammar",
+      "title": "Using A, An, and The Correctly",
+      "subtitle": "Stop dropping articles and sound naturally fluent",
+      "male_name": "Neel",
+      "male_voice": "Puck",
+      "female_name": "Meera",
+      "female_voice": "Aoede",
+      "concepts": [
+        {
+          "rule_title": "'A' / 'An' for any one item; 'The' for a specific one",
+          "pattern": "a book / an email / the report we discussed",
+          "explanation_mr": "कोणतीही एक वस्तू असेल तर 'a/an' (उच्चार स्वराने सुरू झाल्यास 'an'), आणि ठराविक वस्तू असेल तर 'the' वापरा.",
+          "explanation_hi": "किसी एक सामान्य चीज़ के लिए 'a/an' (स्वर की ध्वनि पर 'an'), और किसी ख़ास चीज़ के लिए 'the' लगाएँ।",
+          "explanation_en": "Use 'a/an' when mentioning something the first time; use 'the' when both people know which one.",
+          "example_en": "I sent an email about the meeting.",
+          "avoid_en": "I sent email about meeting."
+        }
+      ],
+      "dialogue": [
+        { "speaker": "M", "en": "Meera, I bought a new notebook for our team notes.", "mr": "मीरा, मी आपल्या टीमच्या नोंदींसाठी एक नवीन वही घेतली आहे.", "hi": "मीरा, मैंने हमारी टीम के नोट्स के लिए एक नई कॉपी ली है।", "note_mr": "पहिल्यांदाच वहीचा उल्लेख केला म्हणून 'a new notebook' वापरले.", "note_hi": "पहली बार जिक्र करने पर 'a new notebook' कहा।", "note_en": "First mention uses 'a'." },
+        { "speaker": "F", "en": "Nice! Can you keep the notebook on my desk?", "mr": "छान! ती वही माझ्या डेस्कवर ठेवशील का?", "hi": "अच्छा! क्या तुम वह कॉपी मेरी डेस्क पर रख दोगे?", "note_mr": "आता त्या ठराविक वहीबद्दल बोलत असल्यामुळे 'the notebook' झाले.", "note_hi": "अब उसी ख़ास कॉपी की बात हो रही है, इसलिए 'the notebook' बना।", "note_en": "Second mention becomes specific: 'the notebook'." },
+        { "speaker": "M", "en": "Sure. Also, an old client called while you were out.", "mr": "नक्कीच. तसेच, तुम्ही बाहेर असताना एका जुन्या क्लायंटचा फोन आला होता.", "hi": "ज़रूर। साथ ही, जब आप बाहर थीं तो एक पुराने क्लाइंट का फोन आया था।", "note_mr": "'old' चा उच्चार 'ओ' (स्वर) ने सुरू होतो म्हणून 'an old client'.", "note_hi": "'old' की ध्वनि स्वर से शुरू होती है, इसलिए 'an old client' आया।", "note_en": "Vowel sound in 'old' requires 'an'." }
+      ]
+    },
+    {
+      "id": "basic_10_prepositions_time",
+      "level": "Basic",
+      "topic": "Grammar",
+      "title": "In, On, and At (Time & Place)",
+      "subtitle": "Master the three tiny words that fix half of common mistakes",
+      "male_name": "Arjun",
+      "male_voice": "Charon",
+      "female_name": "Tara",
+      "female_voice": "Kore",
+      "concepts": [
+        {
+          "rule_title": "At (exact time) · On (day/date) · In (month/year/part of day)",
+          "pattern": "at 5 PM  |  on Monday  |  in July / in the morning",
+          "explanation_mr": "नक्की वेळ असेल तर 'at', वार/तारीख असेल तर 'on', आणि महिना/सकाळ-संध्याकाळसाठी 'in' वापरा.",
+          "explanation_hi": "सही समय के लिए 'at', दिन/तारीख के लिए 'on', और महीने या सुबह-शाम के लिए 'in' लगाएँ।",
+          "explanation_en": "AT for clock times, ON for days & dates, IN for months, years, and morning/evening.",
+          "example_en": "The call is on Friday at 11 AM.",
+          "avoid_en": "The call is in Friday on 11 AM."
+        }
+      ],
+      "dialogue": [
+        { "speaker": "F", "en": "When is our client review scheduled?", "mr": "आपला क्लायंट रिव्ह्यू कधी ठेवला आहे?", "hi": "हमारा क्लाइंट रिव्यू कब तय है?", "note_mr": "वेळ/दिवस विचारण्यासाठी 'When is... scheduled?' वापरतात.", "note_hi": "समय पूछने के लिए 'When is... scheduled?' अच्छा वाक्य है।", "note_en": "Polite workplace scheduling question." },
+        { "speaker": "M", "en": "It is on Thursday at 10:30 in the morning.", "mr": "ती गुरुवार सकाळी १०:३० वाजता आहे.", "hi": "यह गुरुवार को सुबह 10:30 बजे है।", "note_mr": "तिन्ही नियम एका वाक्यात: on Thursday, at 10:30, in the morning!", "note_hi": "तीनों नियम एक ही वाक्य में: on Thursday, at 10:30, in the morning!", "note_en": "All three prepositions used accurately together." },
+        { "speaker": "F", "en": "Perfect, I will be at the office by 10 AM.", "mr": "छान, मी १० वाजेपर्यंत ऑफिसमध्ये असेन.", "hi": "बढ़िया, मैं 10 बजे तक ऑफिस में रहूँगी।", "note_mr": "'by 10 AM' म्हणजे '१० वाजेपर्यंत किंवा त्याआधी'.", "note_hi": "'by 10 AM' का मतलब '10 बजे तक या उससे पहले'।", "note_en": "'By' means 'on or before' a deadline." }
+      ]
+    },
+
+    {
+      "id": "inter_01_present_perfect",
+      "level": "Intermediate",
+      "topic": "Grammar",
+      "title": "Past Simple vs. Present Perfect",
+      "subtitle": "Know when to say 'I did' vs 'I have done'",
+      "male_name": "Neel",
+      "male_voice": "Puck",
+      "female_name": "Tara",
+      "female_voice": "Kore",
+      "related_roleplay_id": "rp_off_sync_01",
+      "concepts": [
+        {
+          "rule_title": "'Have/Has + V3' when time is not mentioned & result matters now",
+          "pattern": "I have finished the report.  vs.  I finished it yesterday.",
+          "explanation_mr": "काम आत्ताच पूर्ण झाले आहे (वेळ महत्त्वाची नाही) तेव्हा 'I have + V3', पण 'काल/गेल्या आठवड्यात' अशी वेळ सांगितल्यास साधा भूतकाळ वापरा.",
+          "explanation_hi": "जब काम का असर अभी हो (समय न बताया हो) तो 'I have + V3', और जब बीता समय (yesterday) बताएँ तो simple past बोलें।",
+          "explanation_en": "Use Present Perfect ('have finished') without a past timestamp; use Past Simple ('finished') with 'yesterday' or 'last week'.",
+          "example_en": "I have already sent the invoice.",
+          "avoid_en": "I have sent the invoice yesterday."
+        }
+      ],
+      "dialogue": [
+        { "speaker": "F", "en": "Have you shared the weekly numbers with the client yet?", "mr": "तू क्लायंटसोबत साप्ताहिक आकडेवारी शेअर केली आहेस का?", "hi": "क्या आपने क्लाइंट के साथ साप्ताहिक आँकड़े साझा कर दिए हैं?", "note_mr": "'yet' प्रश्न आणि नकारार्थी वाक्यात शेवटी वापरतात.", "note_hi": "'yet' का प्रयोग सवालों में 'अभी तक' के अर्थ में होता है।", "note_en": "'Have you... yet?' checks current completion." },
+        { "speaker": "M", "en": "Yes, I have already sent the summary, and I updated the tracker yesterday.", "mr": "हो, मी आधीच सारांश पाठवला आहे, आणि काल ट्रॅकर अपडेट केला.", "hi": "हाँ, मैंने समरी पहले ही भेज दी है, और कल ट्रैकर अपडेट किया था।", "note_mr": "वेळ नसताना 'have sent', पण 'yesterday' सोबत 'updated' वापरले.", "note_hi": "बिना समय के 'have sent', और 'yesterday' के साथ 'updated' सही है।", "note_en": "Great contrast between Present Perfect and Past Simple." },
+        { "speaker": "F", "en": "Awesome! Have they replied to your email?", "mr": "छान! त्यांनी तुझ्या ईमेलला उत्तर दिले आहे का?", "hi": "बढ़िया! क्या उन्होंने आपके ईमेल का जवाब दिया है?", "note_mr": "'Have they replied'—अजूनही चालू स्थिती विचारली.", "note_hi": "'Have they replied'—मौजूदा स्थिति के बारे में पूछा।", "note_en": "Focuses on whether a reply exists right now." },
+        { "speaker": "M", "en": "Not yet, I will follow up this afternoon if needed.", "mr": "अजून नाही, गरज पडल्यास मी आज दुपारी फॉलो-अप घेईन.", "hi": "अभी तक नहीं, ज़रूरत पड़ी तो मैं आज दोपहर फॉलो-अप कर लूँगा।", "note_mr": "नकारार्थी लहान उत्तर: 'Not yet'.", "note_hi": "संक्षिप्त नकारात्मक उत्तर: 'Not yet'।", "note_en": "Natural short reply for something still pending." }
+      ]
+    },
+    {
+      "id": "inter_02_leave_request",
+      "level": "Intermediate",
+      "topic": "Workplace",
+      "title": "Asking for Leave Professionally",
+      "subtitle": "Give a clear reason and handover plan without sounding hesitant",
+      "male_name": "Arjun",
+      "male_voice": "Charon",
+      "female_name": "Tara",
+      "female_voice": "Kore",
+      "related_roleplay_id": "rp_off_leave_01",
+      "concepts": [
+        {
+          "rule_title": "Use 'I would like to request...' instead of 'I want leave'",
+          "pattern": "I would like to take [2 days] off on [dates].",
+          "explanation_mr": "'I want leave' खूप थेट वाटते. त्याऐवजी 'I would like to take two days off' अधिक व्यावसायिक वाटते.",
+          "explanation_hi": "'I want leave' थोड़ा रूखा लगता है। इसकी जगह 'I would like to take two days off' ज़्यादा प्रोफेशनल है।",
+          "explanation_en": "'Would like to' sounds polite and professional to managers.",
+          "example_en": "I would like to take two days off next week.",
+          "avoid_en": "I want two days leave."
+        }
+      ],
+      "dialogue": [
+        { "speaker": "M", "en": "Hi Tara, do you have a quick minute? I would like to request leave next Thursday and Friday.", "mr": "हाय तारा, एक मिनिट वेळ आहे का? मला पुढच्या गुरुवार आणि शुक्रवारी सुट्टी हवी आहे.", "hi": "हाय तारा, क्या आपके पास एक मिनट है? मैं अगले गुरुवार और शुक्रवार की छुट्टी चाहता हूँ।", "note_mr": "आधी वेळ विचारणे ('do you have a quick minute?') व्यावसायिक शिष्टाचार आहे.", "note_hi": "पहले समय पूछना ('do you have a quick minute?') अच्छा शिष्टाचार है।", "note_en": "Polite opener before making a request." },
+        { "speaker": "F", "en": "Sure, Arjun. How will your client reports be covered while you are away?", "mr": "हो अर्जुन. तू नसताना तुझ्या क्लायंट रिपोर्ट्सचे काम कोण पाहील?", "hi": "हाँ अर्जुन। जब तुम नहीं रहोगे तो तुम्हारी क्लाइंट रिपोर्ट्स कौन संभालेगा?", "note_mr": "'while you are away' म्हणजे 'तुम्ही सुट्टीवर असताना'.", "note_hi": "'while you are away' का अर्थ 'आपकी अनुपस्थिति में'।", "note_en": "Natural phrase for absence." },
+        { "speaker": "M", "en": "I will finish the drafts before Wednesday, and Priya has agreed to handle urgent updates.", "mr": "मी बुधवारपूर्वी मसुदे पूर्ण करेन, आणि तातडीचे अपडेट्स प्रिया सांभाळायला तयार आहे.", "hi": "मैं बुधवार से पहले ड्राफ्ट पूरा कर दूँगा, और ज़रूरी अपडेट्स प्रिया संभालने को तैयार है।", "note_mr": "स्वतःचे नियोजन + कोणाकडे जबाबदारी दिली हे स्पष्ट सांगितले.", "note_hi": "अपना प्लान और बैकअप व्यक्ति का नाम साफ़ बताया।", "note_en": "Proactive handover reassures any manager." }
+      ]
+    },
+    {
+      "id": "inter_03_explaining_delays",
+      "level": "Intermediate",
+      "topic": "Workplace",
+      "title": "Explaining Delays Without Excuses",
+      "subtitle": "Own the gap calmly and commit to a realistic next step",
+      "male_name": "Neel",
+      "male_voice": "Puck",
+      "female_name": "Meera",
+      "female_voice": "Aoede",
+      "related_roleplay_id": "rp_off_sync_01",
+      "concepts": [
+        {
+          "rule_title": "Acknowledge + Reason + New Deadline",
+          "pattern": "We hit a slight delay due to [reason]. We will share it by [new time].",
+          "explanation_mr": "उशीर झाल्यावर फक्त कारण देऊ नका—कधी पूर्ण होईल ही नवीन वेळ नक्की सांगा.",
+          "explanation_hi": "देरी होने पर सिर्फ़ बहाना न बनाएँ—काम कब तक पूरा होगा, इसका नया समय ज़रूर बताएँ।",
+          "explanation_en": "Pair any delay explanation immediately with a concrete revised timeline.",
+          "example_en": "The report is delayed due to pending data; we'll send it by 4 PM.",
+          "avoid_en": "Actually sir problem came so it got late."
+        }
+      ],
+      "dialogue": [
+        { "speaker": "F", "en": "Neel, we were expecting the vendor sheet this morning. What is the status?", "mr": "नील, आम्हाला आज सकाळी व्हेंडर शीट अपेक्षित होती. काय स्थिती आहे?", "hi": "नील, हमें आज सुबह वेंडर शीट की उम्मीद थी। अभी क्या स्थिति है?", "note_mr": "'What is the status?' हे कामाची स्थिती विचारण्याचे सभ्य वाक्य आहे.", "note_hi": "'What is the status?' काम का अपडेट पूछने का प्रोफेशनल तरीका है।", "note_en": "Crisp status inquiry." },
+        { "speaker": "M", "en": "Apologies for the delay. We hit a snag verifying two GST numbers, so it took longer than planned.", "mr": "उशिराबद्दल क्षमस्व. दोन जीएसटी नंबर तपासताना अडचण आली, त्यामुळे अपेक्षेपेक्षा जास्त वेळ लागला.", "hi": "देरी के लिए माफ़ी चाहता हूँ। दो जीएसटी नंबर जाँचने में अड़चन आई, इसलिए उम्मीद से ज़्यादा समय लगा।", "note_mr": "'hit a snag' म्हणजे अचानक छोटी अडचण येणे.", "note_hi": "'hit a snag' का अर्थ है अचानक कोई रुकावट आना।", "note_en": "'Hit a snag' is a natural business idiom." },
+        { "speaker": "F", "en": "Thanks for letting me know. When can I count on having it?", "mr": "सांगितल्याबद्दल धन्यवाद. मी हे कधीपर्यंत मिळेल असे समजू?", "hi": "बताने के लिए धन्यवाद। मैं इसे कब तक मिलने की उम्मीद रखूँ?", "note_mr": "'count on' म्हणजे 'भरवसा ठेवणे'.", "note_hi": "'count on' का मतलब 'भरोसा करना'।", "note_en": "Polite way to ask for a firm commitment." },
+        { "speaker": "M", "en": "You will have the final file in your inbox by 3 PM today.", "mr": "आज दुपारी ३ वाजेपर्यंत फायनल फाईल तुमच्या इनबॉक्समध्ये असेल.", "hi": "आज दोपहर 3 बजे तक फ़ाइनल फ़ाइल आपके इनबॉक्स में होगी।", "note_mr": "स्पष्ट वचनबद्धता ('You will have... by 3 PM') आत्मविश्वास दाखवते.", "note_hi": "स्पष्ट समय ('by 3 PM') देने से भरोसा बढ़ता है।", "note_en": "Confident, specific deadline." }
+      ]
+    },
+    {
+      "id": "inter_04_polite_disagreement",
+      "level": "Intermediate",
+      "topic": "Workplace",
+      "title": "Disagreeing Politely in Meetings",
+      "subtitle": "Share a different view without sounding rude or confrontational",
+      "male_name": "Arjun",
+      "male_voice": "Charon",
+      "female_name": "Meera",
+      "female_voice": "Aoede",
+      "related_roleplay_id": "rp_biz_nego_01",
+      "concepts": [
+        {
+          "rule_title": "Validate first, then share your perspective",
+          "pattern": "I see your point, however / from another angle...",
+          "explanation_mr": "थेट 'You are wrong' म्हणण्याऐवजी 'I see your point, however...' ने तुमचे वेगळे मत मांडा.",
+          "explanation_hi": "सीधे 'You are wrong' कहने के बजाय 'I see your point, however...' से अपनी बात रखें।",
+          "explanation_en": "Acknowledge the other person's idea before offering your alternative.",
+          "example_en": "I see your point, though a shorter timeline might affect quality.",
+          "avoid_en": "No, your idea is wrong."
+        }
+      ],
+      "dialogue": [
+        { "speaker": "F", "en": "I think we should launch the campaign tomorrow without extra testing.", "mr": "मला वाटते आपण उद्याच अतिरिक्त तपासणीशिवाय कॅम्पेन सुरू करावे.", "hi": "मुझे लगता है हमें बिना अतिरिक्त टेस्टिंग के कल ही कैंपेन शुरू कर देना चाहिए।", "note_mr": "स्वतःचे मत मांडण्यासाठी 'I think we should...' वापरले.", "note_hi": "अपनी राय देने के लिए 'I think we should...' कहा।", "note_en": "Clear proposal statement." },
+        { "speaker": "M", "en": "I understand the urgency, Meera. However, one quick review could prevent customer errors.", "mr": "मला घाई समजते आहे, मीरा. पण एक छोटी तपासणी ग्राहकांच्या चुका टाळू शकते.", "hi": "मैं जल्दी की वजह समझता हूँ, मीरा। हालाँकि, एक छोटी जाँच ग्राहकों की गलतियाँ रोक सकती है।", "note_mr": "आधी सहमती ('I understand...') दाखवून मग 'However...' ने वेगळा विचार मांडला.", "note_hi": "पहले सहमति जताकर फिर 'However...' से अपनी चिंता रखी।", "note_en": "Respectful disagreement structure." },
+        { "speaker": "F", "en": "Fair enough. How long would that review take?", "mr": "बरोबर आहे. त्या तपासणीला किती वेळ लागेल?", "hi": "बात तो सही है। उस जाँच में कितना समय लगेगा?", "note_mr": "'Fair enough' म्हणजे 'तुमचा मुद्दा पटला'.", "note_hi": "'Fair enough' मतलब 'आपकी बात जायज़ है'।", "note_en": "Natural way to accept a valid point." }
+      ]
+    },
+    {
+      "id": "inter_05_follow_up",
+      "level": "Intermediate",
+      "topic": "Workplace",
+      "title": "Following Up Gently With Colleagues",
+      "subtitle": "Nudge someone on pending work while keeping relations warm",
+      "male_name": "Neel",
+      "male_voice": "Puck",
+      "female_name": "Tara",
+      "female_voice": "Kore",
+      "related_roleplay_id": "rp_off_colleague_01",
+      "concepts": [
+        {
+          "rule_title": "Soften reminders with 'Just checking in' or 'Gentle reminder'",
+          "pattern": "Just following up on [item] — do you need anything from my side?",
+          "explanation_mr": "कामाचा पाठपुरावा करताना मदतीची तयारी दाखवली की समोरच्याला दबाव वाटत नाही.",
+          "explanation_hi": "फॉलो-अप करते समय मदद की पेशकश करने से सामने वाले पर दबाव नहीं लगता।",
+          "explanation_en": "Pair a follow-up with an offer to help so it feels collaborative.",
+          "example_en": "Just checking in on the invoice—let me know if you need any details.",
+          "avoid_en": "Why you didn't send invoice yet?"
+        }
+      ],
+      "dialogue": [
+        { "speaker": "M", "en": "Hi Tara, just following up on the budget sheet I sent on Monday.", "mr": "हाय तारा, मी सोमवारी पाठवलेल्या बजेट शीटबद्दल विचारत होतो.", "hi": "हाय तारा, मैंने सोमवार को जो बजट शीट भेजी थी, उसी के बारे में पूछ रहा था।", "note_mr": "'Just following up on...' सौम्य रिमाइंडरसाठी उत्तम.", "note_hi": "'Just following up on...' विनम्र फॉलो-अप के लिए बेहतरीन है।", "note_en": "Friendly follow-up opener." },
+        { "speaker": "F", "en": "Oh yes, I haven't reviewed the last tab yet. It's been a busy week.", "mr": "हो, मी अजून शेवटचा टॅब पाहिला नाहीये. हा आठवडा खूप व्यस्त होता.", "hi": "हाँ, मैंने अभी आखिरी टैब नहीं देखा है। यह हफ़्ता बहुत व्यस्त रहा।", "note_mr": "'haven't reviewed... yet' म्हणजे 'अजून पाहिलेले नाही'.", "note_hi": "'haven't reviewed... yet' का मतलब 'अभी तक नहीं देखा है'।", "note_en": "Present perfect with 'yet'." },
+        { "speaker": "M", "en": "Totally understand! Would it help if I walk you through it in five minutes?", "mr": "पूर्णपणे समजू शकतो! मी पाच मिनिटांत ते समजावून सांगितले तर चालेल का?", "hi": "बिल्कुल समझता हूँ! अगर मैं पाँच मिनट में आपको समझा दूँ तो क्या आसान रहेगा?", "note_mr": "'walk you through' म्हणजे टप्प्याटप्प्याने समजावून सांगणे.", "note_hi": "'walk you through' मतलब आसान तरीके से समझाना।", "note_en": "Helpful collaborative offer." }
+      ]
+    },
+    {
+      "id": "inter_06_phone_support",
+      "level": "Intermediate",
+      "topic": "Workplace",
+      "title": "Handling Phone & Support Calls",
+      "subtitle": "State issues clearly, spell details, and get a ticket number",
+      "male_name": "Arjun",
+      "male_voice": "Charon",
+      "female_name": "Tara",
+      "female_voice": "Kore",
+      "related_roleplay_id": "rp_adm_support_01",
+      "concepts": [
+        {
+          "rule_title": "Be specific: What happened + When + Reference ID",
+          "pattern": "I am calling regarding [issue] that happened on [date].",
+          "explanation_mr": "कस्टमर केअरला फोन करताना 'I am calling regarding...' ने सुरुवात केल्यास काम लवकर होते.",
+          "explanation_hi": "कस्टमर केयर को कॉल करते समय 'I am calling regarding...' से शुरू करें।",
+          "explanation_en": "Lead with the exact purpose using 'I am calling regarding...'",
+          "example_en": "I am calling regarding a duplicate payment on May 12.",
+          "avoid_en": "My money gone two times, check."
+        }
+      ],
+      "dialogue": [
+        { "speaker": "F", "en": "Thank you for calling support. How may I assist you today?", "mr": "सपोर्टला कॉल केल्याबद्दल धन्यवाद. मी तुम्हाला आज कशी मदत करू शकते?", "hi": "सपोर्ट पर कॉल करने के लिए धन्यवाद। आज मैं आपकी क्या मदद कर सकती हूँ?", "note_mr": "'How may I assist you?' हे अत्यंत नम्र ग्राहक सेवा वाक्य आहे.", "note_hi": "'How may I assist you?' कस्टमर केयर का विनम्र अभिवादन है।", "note_en": "Formal support greeting." },
+        { "speaker": "M", "en": "Hi, I am calling regarding a double charge on my card yesterday.", "mr": "नमस्कार, काल माझ्या कार्डवरून दोनदा पैसे कापले गेले, त्याबद्दल मी कॉल करत आहे.", "hi": "नमस्ते, कल मेरे कार्ड से दो बार पैसे कट गए, मैं उसी के बारे में कॉल कर रहा हूँ।", "note_mr": "'double charge' म्हणजे एकाच व्यवहाराचे दोनदा पैसे कट होणे.", "note_hi": "'double charge' का मतलब एक ही चीज़ के लिए दो बार पैसे कटना।", "note_en": "Clear problem summary in one sentence." },
+        { "speaker": "F", "en": "I apologize for the inconvenience. Let me raise a refund ticket right away.", "mr": "झालेल्या गैरसोयीबद्दल क्षमस्व. मी लगेच रिफंड तिकीट तयार करते.", "hi": "हुई असुविधा के लिए क्षमा चाहती हूँ। मैं अभी रिफ़ंड टिकट बना देती हूँ।", "note_mr": "'inconvenience' म्हणजे गैरसोय.", "note_hi": "'inconvenience' का अर्थ 'असुविधा'।", "note_en": "Standard polite apology." },
+        { "speaker": "M", "en": "Could you please share the ticket number and expected timeline?", "mr": "कृपया तिकीट क्रमांक आणि पैसे परत येण्याची अपेक्षित वेळ सांगाल का?", "hi": "कृपया टिकट नंबर और रिफ़ंड आने का संभावित समय बता देंगी?", "note_mr": "'expected timeline' विचारल्याने पुढचा पाठपुरावा सोपा होतो.", "note_hi": "'expected timeline' पूछने से फॉलो-अप आसान होता है।", "note_en": "Essential closing question on any support call." }
+      ]
+    },
+    {
+      "id": "inter_07_interview_strengths",
+      "level": "Intermediate",
+      "topic": "Interview",
+      "title": "Talking About Strengths With Proof",
+      "subtitle": "Back up your strength with a short real example",
+      "male_name": "Neel",
+      "male_voice": "Puck",
+      "female_name": "Meera",
+      "female_voice": "Aoede",
+      "related_roleplay_id": "rp_int_behav_01",
+      "concepts": [
+        {
+          "rule_title": "Strength + Short Example = Credibility",
+          "pattern": "One of my key strengths is [skill]. For example, when...",
+          "explanation_mr": "मुलाखतीत फक्त 'I am hardworking' म्हणू नका; सोबत एक लहान उदाहरण द्या.",
+          "explanation_hi": "इंटरव्यू में सिर्फ़ 'I am hardworking' न कहें; साथ में एक छोटा उदाहरण ज़रूर दें।",
+          "explanation_en": "Always pair a strength claim with a concrete 1-sentence example.",
+          "example_en": "One of my strengths is staying calm under pressure. For instance...",
+          "avoid_en": "My strength is hard working and positive attitude."
+        }
+      ],
+      "dialogue": [
+        { "speaker": "F", "en": "Neel, what would you say is your biggest strength at work?", "mr": "नील, कामाच्या ठिकाणी तुमची सर्वात मोठी ताकद कोणती आहे?", "hi": "नील, काम में आपकी सबसे बड़ी ताकत क्या है?", "note_mr": "मुलाखतीतील सर्वात सामान्य प्रश्न.", "note_hi": "इंटरव्यू का सबसे आम सवाल।", "note_en": "Classic HR question." },
+        { "speaker": "M", "en": "One of my key strengths is attention to detail. For example, I caught a pricing mismatch before a major client proposal went out.", "mr": "माझी एक मुख्य ताकद म्हणजे बारीक लक्ष देणे. उदाहरणार्थ, एक मोठा प्रस्ताव पाठवण्यापूर्वी मी किमतीतील चूक शोधली.", "hi": "मेरी मुख्य ताकत बारीकी से ध्यान देना है। उदाहरण के लिए, एक बड़ा प्रपोज़ल भेजने से पहले मैंने कीमत की गलती पकड़ी।", "note_mr": "'For example' देऊन स्वतःचे कौशल्य सिद्ध केले.", "note_hi": "'For example' देकर अपनी बात को साबित किया।", "note_en": "Proof makes your answer memorable." },
+        { "speaker": "F", "en": "That's a great catch! How did the team react?", "mr": "खूपच छान! टीमची प्रतिक्रिया काय होती?", "hi": "यह तो बहुत बढ़िया रहा! टीम की क्या प्रतिक्रिया थी?", "note_mr": "'great catch' म्हणजे वेळेवर चूक पकडल्याबद्दल कौतुक.", "note_hi": "'great catch' मतलब समय पर गलती पकड़ने की तारीफ़।", "note_en": "Idiomatic praise in workplace English." }
+      ]
+    },
+    {
+      "id": "inter_08_conditionals",
+      "level": "Intermediate",
+      "topic": "Grammar",
+      "title": "If Clauses (Real vs. Hypothetical)",
+      "subtitle": "Express conditions cleanly in business & daily life",
+      "male_name": "Arjun",
+      "male_voice": "Charon",
+      "female_name": "Tara",
+      "female_voice": "Kore",
+      "related_roleplay_id": "rp_biz_nego_01",
+      "concepts": [
+        {
+          "rule_title": "Real future plan: 'If + present, will + verb'",
+          "pattern": "If you sign today, we will offer a 10% discount.",
+          "explanation_mr": "'If' असलेल्या भागात 'will' वापरू नका ('If you will sign' चुकीचे); 'If you sign..., we will...' वापरा.",
+          "explanation_hi": "'If' वाले हिस्से में 'will' न लगाएँ ('If you will sign' गलत); 'If you sign..., we will...' बोलें।",
+          "explanation_en": "Never put 'will' inside the 'if' clause for real conditions.",
+          "example_en": "If we start early, we will finish on time.",
+          "avoid_en": "If we will start early, we will finish."
+        }
+      ],
+      "dialogue": [
+        { "speaker": "F", "en": "If we finalize the vendor by Friday, will the delivery arrive next week?", "mr": "जर आपण शुक्रवारपर्यंत व्हेंडर निश्चित केला, तर डिलिव्हरी पुढच्या आठवड्यात येईल का?", "hi": "अगर हम शुक्रवार तक वेंडर तय कर लें, तो क्या डिलीवरी अगले हफ्ते आ जाएगी?", "note_mr": "'If we finalize' (वर्तमानकाळ) + 'will the delivery arrive' (भविष्यकाळ).", "note_hi": "'If we finalize' (वर्तमान) + 'will... arrive' (भविष्य)।", "note_en": "First conditional structure." },
+        { "speaker": "M", "en": "Yes! If they confirm stock today, we will get it by Wednesday.", "mr": "हो! जर त्यांनी आज स्टॉक कन्फर्म केला, तर बुधवारपर्यंत मिळेल.", "hi": "हाँ! अगर वे आज स्टॉक कन्फ़र्म कर दें, तो हमें बुधवार तक मिल जाएगा।", "note_mr": "पहिल्या भागात 'confirm' आणि दुसऱ्या भागात 'we will get'.", "note_hi": "पहले भाग में 'confirm' और दूसरे भाग में 'we will get'।", "note_en": "Clean conditional reply." }
+      ]
+    },
+    {
+      "id": "inter_09_modals_could_should",
+      "level": "Intermediate",
+      "topic": "Grammar",
+      "title": "Should, Could, and Would Nuances",
+      "subtitle": "Give advice, possibilities, and polite offers accurately",
+      "male_name": "Neel",
+      "male_voice": "Puck",
+      "female_name": "Meera",
+      "female_voice": "Aoede",
+      "concepts": [
+        {
+          "rule_title": "Advice ('should') · Possibility ('could') · Polite preference ('would')",
+          "pattern": "We should double-check. / We could try Option B. / I would prefer...",
+          "explanation_mr": "'Should' म्हणजे सल्ला/योग्य गोष्ट, 'Could' म्हणजे पर्याय/शक्यता, आणि 'Would' म्हणजे नम्र पसंती.",
+          "explanation_hi": "'Should' सलाह के लिए, 'Could' विकल्प/संभावना के लिए, और 'Would' विनम्र पसंद के लिए आता है।",
+          "explanation_en": "Use 'should' for advice, 'could' for options, and 'would' for polite preferences.",
+          "example_en": "We could schedule the meeting for Tuesday instead.",
+          "avoid_en": "We can do meeting Tuesday better."
+        }
+      ],
+      "dialogue": [
+        { "speaker": "M", "en": "Our client is asking for extra features in the same budget. What should we do?", "mr": "आपला क्लायंट त्याच बजेटमध्ये अतिरिक्त फीचर्स मागत आहे. आपण काय करावे?", "hi": "हमारा क्लाइंट उसी बजट में अतिरिक्त फ़ीचर्स माँग रहा है। हमें क्या करना चाहिए?", "note_mr": "'What should we do?' म्हणजे 'योग्य पाऊल काय असावे?'", "note_hi": "'What should we do?' सलाह माँगने के लिए सही प्रश्न है।", "note_en": "'Should' asks for the right decision." },
+        { "speaker": "F", "en": "We could split it into Phase 1 and Phase 2 so it stays affordable.", "mr": "परवडणारे राहण्यासाठी आपण याचे फेज १ आणि फेज २ मध्ये विभाजन करू शकतो.", "hi": "बजट में रखने के लिए हम इसे फेज़ 1 और फेज़ 2 में बाँट सकते हैं।", "note_mr": "'We could...' मधून एक चांगला पर्याय सुचवला.", "note_hi": "'We could...' से एक व्यावहारिक विकल्प सुझाया।", "note_en": "'Could' introduces a constructive option." },
+        { "speaker": "M", "en": "Good idea! I would prefer explaining Phase 1 first on the call.", "mr": "छान कल्पना! कॉलवर आधी फेज १ समजावून सांगायला मला आवडेल.", "hi": "बढ़िया विचार! कॉल पर पहले फेज़ 1 समझाना मुझे बेहतर लगेगा।", "note_mr": "'I would prefer...' ने स्वतःची पसंती नम्रपणे सांगितली.", "note_hi": "'I would prefer...' से अपनी प्राथमिकता विनम्रता से बताई।", "note_en": "Polite professional preference." }
+      ]
+    },
+    {
+      "id": "inter_10_confirming_action_items",
+      "level": "Intermediate",
+      "topic": "Business",
+      "title": "Summarizing & Confirming Next Steps",
+      "subtitle": "Close any meeting or client call clearly and professionally",
+      "male_name": "Arjun",
+      "male_voice": "Charon",
+      "female_name": "Tara",
+      "female_voice": "Kore",
+      "related_roleplay_id": "rp_biz_client_01",
+      "concepts": [
+        {
+          "rule_title": "Recap Who + What + By When",
+          "pattern": "Just to recap, I will [action] by [day], and you will [action].",
+          "explanation_mr": "मीटिंगच्या शेवटी 'Just to recap...' म्हणून सर्व निर्णय पुन्हा स्पष्ट केल्यास गैरसमज होत नाहीत.",
+          "explanation_hi": "मीटिंग के अंत में 'Just to recap...' कहकर मुख्य बातें दोहराने से गलतफहमी नहीं होती।",
+          "explanation_en": "Always end business calls with a quick recap of owners and deadlines.",
+          "example_en": "Just to recap, I'll send the proposal by tomorrow noon.",
+          "avoid_en": "Okay done, bye."
+        }
+      ],
+      "dialogue": [
+        { "speaker": "M", "en": "Before we wrap up, let me quickly recap our next steps.", "mr": "आपण कॉल संपवण्यापूर्वी, मी पुढच्या टप्प्यांचा थोडक्यात आढावा घेतो.", "hi": "कॉल खत्म करने से पहले, आइए अगले कदम संक्षेप में दोहरा लें।", "note_mr": "'Before we wrap up' म्हणजे 'मीटिंग संपवण्यापूर्वी'.", "note_hi": "'Before we wrap up' मतलब 'बैठक समाप्त करने से पहले'।", "note_en": "Smooth transition to closing a call." },
+        { "speaker": "F", "en": "Please go ahead, Arjun.", "mr": "हो नक्की, पुढे सांगा अर्जुन.", "hi": "जी बिल्कुल, बताइए अर्जुन।", "note_mr": "'Please go ahead' म्हणजे 'पुढे बोला / सुरू ठेवा'.", "note_hi": "'Please go ahead' मतलब 'आगे बढ़ें / बोलें'।", "note_en": "Polite signal to continue." },
+        { "speaker": "M", "en": "I will email the revised quote by 5 PM today, and you will confirm the pilot dates by Monday.", "mr": "मी आज संध्याकाळी ५ वाजेपर्यंत सुधारित कोटेशन ईमेल करेन, आणि तुम्ही सोमवारपर्यंत पायलट तारखा कन्फर्म कराल.", "hi": "मैं आज शाम 5 बजे तक नया कोटेशन ईमेल कर दूँगा, और आप सोमवार तक पायलट की तारीख़ें कन्फ़र्म करेंगी।", "note_mr": "दोन्ही बाजूंची कामे व तारखा स्पष्ट मांडल्या.", "note_hi": "दोनों पक्षों की ज़िम्मेदारी और समय स्पष्ट किया।", "note_en": "Clear mutual accountability." },
+        { "speaker": "F", "en": "Sounds like a plan! Talk to you on Monday.", "mr": "बरोबर आहे! सोमवारी बोलूया.", "hi": "बिल्कुल ठीक! सोमवार को बात करते हैं।", "note_mr": "'Sounds like a plan' म्हणजे 'ही योजना एकदम ठीक आहे'.", "note_hi": "'Sounds like a plan' मतलब 'यह प्लान बहुत बढ़िया है'।", "note_en": "Friendly, confident sign-off." }
+      ]
+    }
+  ]
+}

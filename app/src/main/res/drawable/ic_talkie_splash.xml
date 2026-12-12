@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Friendly speech bubble -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,24 C34.12,24 18,37.88 18,55 C18,64.25 22.72,72.55 30.25,78.18 L27.5,87.5 L38.6,82.65 C43.35,84.82 48.55,86 54,86 C73.88,86 90,72.12 90,55 C90,37.88 73.88,24 54,24 Z" />
+    <!-- Sound bars inside bubble -->
+    <path
+        android:fillColor="#4338CA"
+        android:pathData="M38,50 C39.66,50 41,51.34 41,53 L41,57 C41,58.66 39.66,60 38,60 C36.34,60 35,58.66 35,57 L35,53 C35,51.34 36.34,50 38,50 Z" />
+    <path
+        android:fillColor="#F97316"
+        android:pathData="M48.5,42 C50.16,42 51.5,43.34 51.5,45 L51.5,65 C51.5,66.66 50.16,68 48.5,68 C46.84,68 45.5,66.66 45.5,65 L45.5,45 C45.5,43.34 46.84,42 48.5,42 Z" />
+    <path
+        android:fillColor="#4338CA"
+        android:pathData="M59.5,45 C61.16,45 62.5,46.34 62.5,48 L62.5,62 C62.5,63.66 61.16,65 59.5,65 C57.84,65 56.5,63.66 56.5,62 L56.5,48 C56.5,46.34 57.84,45 59.5,45 Z" />
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M70,49 C71.66,49 73,50.34 73,52 L73,58 C73,59.66 71.66,61 70,61 C68.34,61 67,59.66 67,58 L67,52 C67,50.34 68.34,49 70,49 Z" />
+</vector>

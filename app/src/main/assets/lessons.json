@@ -1,0 +1,550 @@
+{
+  "lessons": [
+    {
+      "id": "daily_cafe_01",
+      "section": "lesson",
+      "category": "Basic Day-to-Day",
+      "track": "Daily Survival",
+      "difficulty": "Basic",
+      "memory_tier": "SHORT",
+      "turn_range_hint": "5-6 turns",
+      "target_turns_min": 5,
+      "target_turns_max": 6,
+      "scenario_title": "Ordering at a café",
+      "subtitle": "Order a drink, ask the price, and pay by UPI",
+      "persona": "Neel, a friendly café server",
+      "voice": "Puck",
+      "user_goal": "Order a drink and a snack, ask the price, and choose how to pay",
+      "duration_hint": "2-3 min",
+      "is_coming_soon": false,
+      "opening_variations": [
+        "Start as Neel welcoming a customer on a sunny morning and asking what they'd like to drink.",
+        "Start as Neel saying today's special is filter coffee with toasted sandwich, and ask what they want.",
+        "Start as Neel greeting a customer who just walked up to the counter during tea time."
+      ],
+      "target_phrases": [
+        { "en": "Can I have a coffee, please?", "mr": "मला एक कॉफी मिळेल का?", "hi": "क्या मुझे एक कॉफ़ी मिलेगी?" },
+        { "en": "How much is it?", "mr": "याची किंमत किती आहे?", "hi": "यह कितने का है?" },
+        { "en": "I'll pay by UPI.", "mr": "मी UPI ने पैसे देईन.", "hi": "मैं UPI से पैसे दूँगा/दूँगी।" }
+      ]
+    },
+    {
+      "id": "office_leave_01",
+      "section": "lesson",
+      "category": "Office (Non-Tech)",
+      "track": "Office & Career",
+      "difficulty": "Intermediate",
+      "memory_tier": "MEDIUM",
+      "turn_range_hint": "10-12 turns",
+      "target_turns_min": 10,
+      "target_turns_max": 12,
+      "scenario_title": "Asking your manager for leave",
+      "subtitle": "Request two days off politely and explain handover",
+      "persona": "Tara, your team manager",
+      "voice": "Kore",
+      "user_goal": "Ask for two days of leave, give a reason, and say who will cover your work",
+      "duration_hint": "4 min",
+      "is_coming_soon": false,
+      "opening_variations": [
+        "Start as Tara looking up from your desk and asking what they wanted to discuss.",
+        "Start as Tara on a quick team call asking if everything is on track for this week."
+      ],
+      "target_phrases": [
+        { "en": "I would like to take two days off.", "mr": "मला दोन दिवसांची सुट्टी हवी आहे.", "hi": "मुझे दो दिन की छुट्टी चाहिए।" },
+        { "en": "I have a family function.", "mr": "माझ्या घरी एक कौटुंबिक कार्यक्रम आहे.", "hi": "मेरे घर पर एक पारिवारिक कार्यक्रम है।" },
+        { "en": "My colleague will handle my work.", "mr": "माझा सहकारी माझे काम सांभाळेल.", "hi": "मेरा सहकर्मी मेरा काम संभाल लेगा।" }
+      ]
+    },
+    {
+      "id": "interview_intro_01",
+      "section": "lesson",
+      "category": "Interview Level",
+      "track": "Interview Prep",
+      "difficulty": "Advanced",
+      "memory_tier": "LONG",
+      "turn_range_hint": "15-20+ turns",
+      "target_turns_min": 15,
+      "target_turns_max": 20,
+      "scenario_title": "Introduce yourself",
+      "subtitle": "Share your background, strength, and motivation",
+      "persona": "Tara, an HR interviewer",
+      "voice": "Kore",
+      "user_goal": "Introduce yourself, describe one strength, and explain why you want the job",
+      "duration_hint": "6-8 min",
+      "is_coming_soon": false,
+      "opening_variations": [
+        "Start as Tara welcoming the candidate warmly and asking them to tell you about themselves.",
+        "Start as Tara thanking the candidate for joining on time and asking what got them interested in this role."
+      ],
+      "target_phrases": [
+        { "en": "I have recently completed my degree.", "mr": "मी नुकतीच माझी पदवी पूर्ण केली आहे.", "hi": "मैंने हाल ही में अपनी डिग्री पूरी की है।" },
+        { "en": "One of my strengths is teamwork.", "mr": "संघात काम करणे ही माझी एक ताकद आहे.", "hi": "टीम में काम करना मेरी एक ताकत है।" },
+        { "en": "I am keen to learn and grow here.", "mr": "मला इथे शिकण्याची आणि प्रगती करण्याची इच्छा आहे.", "hi": "मैं यहाँ सीखने और आगे बढ़ने के लिए उत्सुक हूँ।" }
+      ]
+    },
+    {
+      "id": "grammar_tenses_01",
+      "section": "lesson",
+      "category": "Basic Day-to-Day",
+      "track": "Grammar Drills",
+      "difficulty": "Basic",
+      "memory_tier": "SHORT",
+      "turn_range_hint": "5-6 turns",
+      "target_turns_min": 5,
+      "target_turns_max": 6,
+      "scenario_title": "Past vs. Present Perfect",
+      "subtitle": "Talk about what you did yesterday vs. recently",
+      "persona": "Aarav, a patient English coach",
+      "voice": "Puck",
+      "user_goal": "Describe three things you did this week using natural past tense",
+      "duration_hint": "Coming soon",
+      "is_coming_soon": true,
+      "target_phrases": [
+        { "en": "I went to the market yesterday.", "mr": "मी काल बाजारात गेलो होतो.", "hi": "मैं कल बाज़ार गया था।" },
+        { "en": "I have already finished my work.", "mr": "मी माझे काम आधीच पूर्ण केले आहे.", "hi": "मैंने अपना काम पहले ही पूरा कर लिया है।" }
+      ]
+    },
+
+    {
+      "id": "rp_day_cafe_01",
+      "section": "roleplay",
+      "category": "Basic Day-to-Day",
+      "track": "Basic Day-to-Day",
+      "difficulty": "Basic",
+      "memory_tier": "SHORT",
+      "turn_range_hint": "5-6 turns",
+      "target_turns_min": 5,
+      "target_turns_max": 6,
+      "scenario_title": "Busy Morning at Café",
+      "subtitle": "Neel (Barista) · Customize your order & pay politely",
+      "persona": "Neel, a cheerful barista at a busy Mumbai café",
+      "voice": "Puck",
+      "user_goal": "Order a hot drink with less sugar, ask for a snack recommendation, and pay",
+      "duration_hint": "2-3 min",
+      "is_coming_soon": false,
+      "opening_variations": [
+        "Start mid-rush: greet the customer quickly and ask what coffee or tea they'd like.",
+        "Start by recommending freshly baked banana bread and asking how they take their coffee.",
+        "Start by mentioning cold brew is sold out today and asking what else they would prefer."
+      ],
+      "target_phrases": [
+        { "en": "Less sugar, please.", "mr": "कमी साखर घाला, कृपया.", "hi": "कृपया कम चीनी डालें।" },
+        { "en": "What do you recommend?", "mr": "तुम्ही काय सुचवाल?", "hi": "आप क्या सुझाव देंगे?" },
+        { "en": "Could I get the bill?", "mr": "मला बिल मिळेल का?", "hi": "क्या मुझे बिल मिल सकता है?" }
+      ]
+    },
+    {
+      "id": "rp_day_market_01",
+      "section": "roleplay",
+      "category": "Basic Day-to-Day",
+      "track": "Basic Day-to-Day",
+      "difficulty": "Basic",
+      "memory_tier": "SHORT",
+      "turn_range_hint": "5-6 turns",
+      "target_turns_min": 5,
+      "target_turns_max": 6,
+      "scenario_title": "Grocery & Local Market",
+      "subtitle": "Asha (Shopkeeper) · Ask for fresh items & bargain politely",
+      "persona": "Asha, a friendly neighborhood grocery shopkeeper",
+      "voice": "Kore",
+      "user_goal": "Ask for two fresh items, check the total price, and politely ask for a small discount",
+      "duration_hint": "2-3 min",
+      "is_coming_soon": false,
+      "opening_variations": [
+        "Start by welcoming a regular customer and showing fresh mangoes and vegetables that arrived this morning.",
+        "Start by handing them a basket and asking what groceries they need for the weekend.",
+        "Start by apologizing that small change is short today and asking what they'd like to buy."
+      ],
+      "target_phrases": [
+        { "en": "Are these fresh today?", "mr": "हे आज ताजे आहेत का?", "hi": "क्या ये आज ताज़ा हैं?" },
+        { "en": "Can you give a small discount?", "mr": "थोडी सूट मिळेल का?", "hi": "क्या थोड़ी छूट मिल सकती है?" },
+        { "en": "Please pack them separately.", "mr": "कृपया ते वेगळे पॅक करा.", "hi": "कृपया इन्हें अलग पैक कर दीजिए।" }
+      ]
+    },
+    {
+      "id": "rp_day_clinic_01",
+      "section": "roleplay",
+      "category": "Basic Day-to-Day",
+      "track": "Basic Day-to-Day",
+      "difficulty": "Basic",
+      "memory_tier": "SHORT",
+      "turn_range_hint": "5-6 turns",
+      "target_turns_min": 5,
+      "target_turns_max": 6,
+      "scenario_title": "Visiting a Clinic",
+      "subtitle": "Dr. Meera · Explain symptoms & ask about medicine",
+      "persona": "Dr. Meera, a kind general physician",
+      "voice": "Kore",
+      "user_goal": "Explain your symptoms, say how many days you felt unwell, and ask when to take the medicine",
+      "duration_hint": "2-3 min",
+      "is_coming_soon": false,
+      "opening_variations": [
+        "Start gently as Dr. Meera inviting the patient to sit down and asking what brings them in today.",
+        "Start as Dr. Meera checking their temperature note and asking how long they've been feeling tired."
+      ],
+      "target_phrases": [
+        { "en": "I have had a fever since yesterday.", "mr": "मला कालपासून ताप आहे.", "hi": "मुझे कल से बुखार है।" },
+        { "en": "Should I take this after food?", "mr": "हे जेवणानंतर घ्यायचे का?", "hi": "क्या इसे खाने के बाद लेना है?" },
+        { "en": "Is there anything I should avoid?", "mr": "मी काय खाणे टाळावे का?", "hi": "क्या मुझे किसी चीज़ से परहेज़ करना चाहिए?" }
+      ]
+    },
+    {
+      "id": "rp_day_hotel_01",
+      "section": "roleplay",
+      "category": "Basic Day-to-Day",
+      "track": "Basic Day-to-Day",
+      "difficulty": "Basic",
+      "memory_tier": "SHORT",
+      "turn_range_hint": "5-6 turns",
+      "target_turns_min": 5,
+      "target_turns_max": 6,
+      "scenario_title": "Hotel Check-in & Travel",
+      "subtitle": "Rohan (Receptionist) · Check in & request room preferences",
+      "persona": "Rohan, a polite hotel front-desk receptionist",
+      "voice": "Puck",
+      "user_goal": "Confirm your booking, request a quiet room, and ask about Wi-Fi and breakfast timings",
+      "duration_hint": "2-3 min",
+      "is_coming_soon": false,
+      "opening_variations": [
+        "Start as Rohan welcoming the guest after a late flight and asking for their booking name.",
+        "Start as Rohan explaining two rooms are available—one near the elevator and one on a quiet top floor."
+      ],
+      "target_phrases": [
+        { "en": "I have a reservation under my name.", "mr": "माझ्या नावाने बुकिंग आहे.", "hi": "मेरे नाम से एक बुकिंग है।" },
+        { "en": "Could I get a quiet room?", "mr": "मला शांत खोली मिळेल का?", "hi": "क्या मुझे एक शांत कमरा मिल सकता है?" },
+        { "en": "What time is breakfast served?", "mr": "नाश्त्याची वेळ काय आहे?", "hi": "नाश्ता किस समय मिलता है?" }
+      ]
+    },
+
+    {
+      "id": "rp_int_hr_01",
+      "section": "roleplay",
+      "category": "Interview Level",
+      "track": "Interview Level",
+      "difficulty": "Advanced",
+      "memory_tier": "LONG",
+      "turn_range_hint": "15-20+ turns",
+      "target_turns_min": 15,
+      "target_turns_max": 22,
+      "scenario_title": "HR First-Round Interview",
+      "subtitle": "Tara (HR) · Deep intro, background & career motivation",
+      "persona": "Tara, a sharp yet friendly senior HR interviewer",
+      "voice": "Kore",
+      "user_goal": "Give a structured introduction, explain your background, discuss a past achievement, and ask one question to HR",
+      "duration_hint": "7-9 min",
+      "is_coming_soon": false,
+      "opening_variations": [
+        "Start as Tara welcoming the candidate, confirming audio clarity, and asking for a 1-minute career walk-through.",
+        "Start as Tara noting their resume looks interesting and asking what motivated them to apply for this specific role.",
+        "Start as Tara asking how they would describe their professional journey in three words before diving deeper."
+      ],
+      "target_phrases": [
+        { "en": "Let me walk you through my background.", "mr": "मी माझ्या पार्श्वभूमीबद्दल थोडक्यात सांगतो/सांगते.", "hi": "मैं आपको अपने अनुभव के बारे में संक्षेप में बताता/बताती हूँ।" },
+        { "en": "I am looking for a role where I can grow.", "mr": "मला अशी भूमिका हवी आहे जिथे मी प्रगती करू शकेन.", "hi": "मैं ऐसी भूमिका चाहता/चाहती हूँ जहाँ मैं आगे बढ़ सकूँ।" },
+        { "en": "Could you share what a typical day looks like?", "mr": "येथील नेहमीचे काम कसे असते ते सांगाल का?", "hi": "क्या आप बता सकते हैं कि यहाँ का सामान्य दिन कैसा होता है?" }
+      ]
+    },
+    {
+      "id": "rp_int_behav_01",
+      "section": "roleplay",
+      "category": "Interview Level",
+      "track": "Interview Level",
+      "difficulty": "Advanced",
+      "memory_tier": "LONG",
+      "turn_range_hint": "15-20+ turns",
+      "target_turns_min": 15,
+      "target_turns_max": 22,
+      "scenario_title": "Behavioral & Pressure Round",
+      "subtitle": "Tara (Panel Lead) · Tight deadlines, conflict & teamwork",
+      "persona": "Tara, an experienced hiring panel lead asking follow-up probing questions",
+      "voice": "Kore",
+      "user_goal": "Explain how you handled a tough deadline, resolved a team disagreement, and learned from a mistake",
+      "duration_hint": "7-9 min",
+      "is_coming_soon": false,
+      "opening_variations": [
+        "Start by asking about a time a deadline suddenly moved closer and how they reorganized their work.",
+        "Start by asking them to tell you about a disagreement with a teammate or manager and how they handled it.",
+        "Start by asking what the hardest feedback they ever received was and what they changed afterward."
+      ],
+      "target_phrases": [
+        { "en": "To handle the deadline, I prioritized key tasks.", "mr": "वेळेवर पूर्ण करण्यासाठी मी महत्त्वाची कामे आधी केली.", "hi": "समय पर पूरा करने के लिए मैंने मुख्य कामों को प्राथमिकता दी।" },
+        { "en": "I listened to their perspective first.", "mr": "मी आधी त्यांचे मत ऐकून घेतले.", "hi": "मैंने पहले उनकी बात ध्यान से सुनी।" },
+        { "en": "That experience taught me to communicate early.", "mr": "त्या अनुभवातून मी वेळेवर संवाद साधायला शिकलो.", "hi": "उस अनुभव ने मुझे समय रहते बात करना सिखाया।" }
+      ]
+    },
+    {
+      "id": "rp_int_salary_01",
+      "section": "roleplay",
+      "category": "Interview Level",
+      "track": "Interview Level",
+      "difficulty": "Advanced",
+      "memory_tier": "LONG",
+      "turn_range_hint": "15-20+ turns",
+      "target_turns_min": 15,
+      "target_turns_max": 20,
+      "scenario_title": "Salary & Offer Negotiation",
+      "subtitle": "Vikram (Recruiter) · Discuss CTC, notice period & joining date",
+      "persona": "Vikram, a polite but firm talent acquisition manager",
+      "voice": "Puck",
+      "user_goal": "Share salary expectations confidently, negotiate politely when pushed back, and align on joining date",
+      "duration_hint": "6-8 min",
+      "is_coming_soon": false,
+      "opening_variations": [
+        "Start as Vikram congratulating them on clearing the final round and asking about their current CTC and expectations.",
+        "Start as Vikram saying the team loved them, though the budget is slightly tight, and asking what flexibility they have."
+      ],
+      "target_phrases": [
+        { "en": "Based on my experience, I am expecting...", "mr": "माझ्या अनुभवानुसार माझी अपेक्षा आहे...", "hi": "मेरे अनुभव के आधार पर मेरी अपेक्षा है..." },
+        { "en": "Is there flexibility in the fixed component?", "mr": "फिक्स्ड पगारात थोडी लवचिकता आहे का?", "hi": "क्या फिक्स्ड सैलरी में थोड़ी गुंजाइश है?" },
+        { "en": "I can join after my notice period.", "mr": "मी माझा नोटीस कालावधी पूर्ण झाल्यावर जॉईन होऊ शकतो.", "hi": "मैं अपना नोटिस पीरियड पूरा करके जॉइन कर सकता हूँ।" }
+      ]
+    },
+
+    {
+      "id": "rp_off_leave_01",
+      "section": "roleplay",
+      "category": "Office (Non-Tech)",
+      "track": "Office (Non-Tech)",
+      "difficulty": "Intermediate",
+      "memory_tier": "MEDIUM",
+      "turn_range_hint": "12-15 turns",
+      "target_turns_min": 12,
+      "target_turns_max": 16,
+      "scenario_title": "Leave & Handover Discussion",
+      "subtitle": "Tara (Manager) · Negotiate dates & reassure project coverage",
+      "persona": "Tara, a busy department manager",
+      "voice": "Kore",
+      "user_goal": "Request leave during a busy week, address manager concerns, and finalize a clear handover plan",
+      "duration_hint": "5 min",
+      "is_coming_soon": false,
+      "opening_variations": [
+        "Start as Tara noting next week has a big client review and asking which days they need off.",
+        "Start as Tara welcoming them into the cabin and asking about the urgent leave message they sent."
+      ],
+      "target_phrases": [
+        { "en": "I will complete the urgent tasks before leaving.", "mr": "सुट्टीवर जाण्यापूर्वी मी महत्त्वाची कामे पूर्ण करेन.", "hi": "छुट्टी पर जाने से पहले मैं ज़रूरी काम पूरा कर दूँगा।" },
+        { "en": "I have briefed my colleague on everything.", "mr": "मी माझ्या सहकाऱ्याला सर्व माहिती दिली आहे.", "hi": "मैंने अपने सहकर्मी को सारी जानकारी दे दी है।" },
+        { "en": "I will be reachable on phone for emergencies.", "mr": "तातडीच्या कामासाठी मी फोनवर उपलब्ध राहीन.", "hi": "ज़रूरी काम के लिए मैं फोन पर उपलब्ध रहूँगा।" }
+      ]
+    },
+    {
+      "id": "rp_off_sync_01",
+      "section": "roleplay",
+      "category": "Office (Non-Tech)",
+      "track": "Office (Non-Tech)",
+      "difficulty": "Intermediate",
+      "memory_tier": "MEDIUM",
+      "turn_range_hint": "12-15 turns",
+      "target_turns_min": 12,
+      "target_turns_max": 16,
+      "scenario_title": "Weekly Executive Sync",
+      "subtitle": "Arjun (Director) · Present progress, delays & action items",
+      "persona": "Arjun, an operations director who asks crisp follow-up questions",
+      "voice": "Puck",
+      "user_goal": "Present weekly progress, explain one delay honestly without blaming others, and commit to a new deadline",
+      "duration_hint": "5 min",
+      "is_coming_soon": false,
+      "opening_variations": [
+        "Start as Arjun opening the Monday sync and asking for a quick highlight of last week's numbers.",
+        "Start as Arjun asking why the regional report is still pending and what support the team needs."
+      ],
+      "target_phrases": [
+        { "en": "Here is a quick update on our progress.", "mr": "आमच्या कामाचा हा थोडक्यात आढावा आहे.", "hi": "हमारे काम का यह संक्षिप्त अपडेट है।" },
+        { "en": "We faced a slight delay due to...", "mr": "...मुळे थोडा विलंब झाला.", "hi": "...की वजह से थोड़ी देरी हुई।" },
+        { "en": "We will wrap this up by Thursday.", "mr": "आम्ही हे गुरुवारपर्यंत पूर्ण करू.", "hi": "हम इसे गुरुवार तक पूरा कर लेंगे।" }
+      ]
+    },
+    {
+      "id": "rp_off_colleague_01",
+      "section": "roleplay",
+      "category": "Office (Non-Tech)",
+      "track": "Office (Non-Tech)",
+      "difficulty": "Intermediate",
+      "memory_tier": "MEDIUM",
+      "turn_range_hint": "12-15 turns",
+      "target_turns_min": 12,
+      "target_turns_max": 16,
+      "scenario_title": "Polite Follow-up with Peer",
+      "subtitle": "Priya (Teammate) · Nudge on pending work & reschedule",
+      "persona": "Priya, a helpful but overloaded colleague from the finance/sales team",
+      "voice": "Kore",
+      "user_goal": "Politely follow up on a delayed document, negotiate a realistic time, and coordinate next steps",
+      "duration_hint": "5 min",
+      "is_coming_soon": false,
+      "opening_variations": [
+        "Start as Priya picking up your call and apologizing—she's juggling three urgent requests today.",
+        "Start as Priya saying she saw your email reminder and asking how urgently you need the sheet."
+      ],
+      "target_phrases": [
+        { "en": "Just following up on the sheet I sent.", "mr": "मी पाठवलेल्या शीटबद्दल विचारण्यासाठी फोन केला.", "hi": "मैंने जो शीट भेजी थी, उसी के फॉलो-अप के लिए कॉल किया।" },
+        { "en": "Could you share it by 4 PM today?", "mr": "आज संध्याकाळी ४ पर्यंत पाठवू शकाल का?", "hi": "क्या आप इसे आज शाम 4 बजे तक भेज पाएंगे?" },
+        { "en": "Let me know if you need any data from me.", "mr": "माझ्याकडून काही माहिती हवी असल्यास सांगा.", "hi": "अगर मेरी तरफ़ से कोई डेटा चाहिए तो बताइएगा।" }
+      ]
+    },
+
+    {
+      "id": "rp_adm_vendor_01",
+      "section": "roleplay",
+      "category": "Admin & Ops",
+      "track": "Admin & Ops",
+      "difficulty": "Intermediate",
+      "memory_tier": "MEDIUM",
+      "turn_range_hint": "12-15 turns",
+      "target_turns_min": 12,
+      "target_turns_max": 16,
+      "scenario_title": "Vendor & Delivery Follow-up",
+      "subtitle": "Suresh (Vendor) · Fix delayed shipment & wrong invoice",
+      "persona": "Suresh, a logistics vendor representative",
+      "voice": "Puck",
+      "user_goal": "Report a missing/delayed delivery, point out an invoice error politely, and confirm a revised delivery slot",
+      "duration_hint": "5 min",
+      "is_coming_soon": false,
+      "opening_variations": [
+        "Start as Suresh answering the vendor helpline and asking for the purchase order number.",
+        "Start as Suresh claiming the truck already left yesterday and asking what the issue is."
+      ],
+      "target_phrases": [
+        { "en": "The shipment hasn't arrived yet.", "mr": "माल अजून पोहोचलेला नाही.", "hi": "सामान अभी तक नहीं पहुँचा है।" },
+        { "en": "There is a mismatch in the invoice.", "mr": "बिलामध्ये काही तफावत आहे.", "hi": "बिल में कुछ गड़बड़ी है।" },
+        { "en": "Please confirm the exact delivery time.", "mr": "कृपया डिलिव्हरीची नक्की वेळ कळवा.", "hi": "कृपया डिलीवरी का सही समय कन्फ़र्म करें।" }
+      ]
+    },
+    {
+      "id": "rp_adm_desk_01",
+      "section": "roleplay",
+      "category": "Admin & Ops",
+      "track": "Admin & Ops",
+      "difficulty": "Intermediate",
+      "memory_tier": "MEDIUM",
+      "turn_range_hint": "12-15 turns",
+      "target_turns_min": 12,
+      "target_turns_max": 16,
+      "scenario_title": "Admin & Facilities Helpdesk",
+      "subtitle": "Kiran (Admin) · Book boardroom, passes & AV setup",
+      "persona": "Kiran, an office admin executive managing bookings and guest passes",
+      "voice": "Kore",
+      "user_goal": "Book a meeting room for visiting clients, arrange visitor passes, and resolve an AC/projector issue",
+      "duration_hint": "5 min",
+      "is_coming_soon": false,
+      "opening_variations": [
+        "Start as Kiran at the admin desk saying the main boardroom is currently double-booked.",
+        "Start as Kiran asking how many external guests are arriving tomorrow and what setup is needed."
+      ],
+      "target_phrases": [
+        { "en": "We are expecting four visitors tomorrow.", "mr": "उद्या आमचे चार पाहुणे येणार आहेत.", "hi": "कल हमारे चार मेहमान आने वाले हैं।" },
+        { "en": "Could you arrange temporary passes?", "mr": "तुम्ही तात्पुरते पास तयार करू शकाल का?", "hi": "क्या आप अस्थायी पास बनवा सकते हैं?" },
+        { "en": "The projector isn't connecting properly.", "mr": "प्रोजेक्टर नीट कनेक्ट होत नाहीये.", "hi": "प्रोजेक्टर ठीक से कनेक्ट नहीं हो रहा है।" }
+      ]
+    },
+    {
+      "id": "rp_adm_support_01",
+      "section": "roleplay",
+      "category": "Admin & Ops",
+      "track": "Admin & Ops",
+      "difficulty": "Intermediate",
+      "memory_tier": "MEDIUM",
+      "turn_range_hint": "12-15 turns",
+      "target_turns_min": 12,
+      "target_turns_max": 16,
+      "scenario_title": "Bank & Billing Support Call",
+      "subtitle": "Neha (Support) · Dispute double charge & get ticket ID",
+      "persona": "Neha, a corporate bank customer-care executive",
+      "voice": "Kore",
+      "user_goal": "Explain a duplicate payment clearly, verify details safely, and get a complaint reference number and timeline",
+      "duration_hint": "5 min",
+      "is_coming_soon": false,
+      "opening_variations": [
+        "Start as Neha greeting the caller on the helpline and asking how she can assist today.",
+        "Start as Neha saying a transaction shows as 'pending' on her screen and asking for the date and amount."
+      ],
+      "target_phrases": [
+        { "en": "I was charged twice for the same order.", "mr": "एकाच ऑर्डरचे पैसे दोनदा कापले गेले आहेत.", "hi": "एक ही ऑर्डर के लिए दो बार पैसे कट गए हैं।" },
+        { "en": "When will the refund reflect?", "mr": "परतावा खात्यात कधी जमा होईल?", "hi": "रिफ़ंड खाते में कब तक आएगा?" },
+        { "en": "Please share the complaint reference number.", "mr": "कृपया तक्रार संदर्भ क्रमांक द्या.", "hi": "कृपया शिकायत का रेफ़रेंस नंबर दे दीजिए।" }
+      ]
+    },
+
+    {
+      "id": "rp_biz_client_01",
+      "section": "roleplay",
+      "category": "Business Scenes",
+      "track": "Business Scenes",
+      "difficulty": "Advanced",
+      "memory_tier": "LONG",
+      "turn_range_hint": "18-22 turns",
+      "target_turns_min": 18,
+      "target_turns_max": 22,
+      "scenario_title": "Client Discovery Call",
+      "subtitle": "Meera (Client) · Uncover needs & pitch your solution",
+      "persona": "Meera, a busy retail business owner evaluating your service",
+      "voice": "Kore",
+      "user_goal": "Ask smart discovery questions, explain how your solution helps, handle a pricing objection, and book a next step",
+      "duration_hint": "7-9 min",
+      "is_coming_soon": false,
+      "opening_variations": [
+        "Start as Meera joining the Zoom call with only 15 minutes free and asking you to get straight to the point.",
+        "Start as Meera saying she already uses a competitor and asking what makes your service different.",
+        "Start as Meera explaining her biggest headache is slow customer follow-ups and asking how you'd solve it."
+      ],
+      "target_phrases": [
+        { "en": "What is your biggest challenge right now?", "mr": "सध्या तुमची सर्वात मोठी अडचण काय आहे?", "hi": "अभी आपकी सबसे बड़ी चुनौती क्या है?" },
+        { "en": "Here is how we can save your team time.", "mr": "आम्ही तुमच्या टीमचा वेळ असा वाचवू शकतो.", "hi": "इस तरह हम आपकी टीम का समय बचा सकते हैं।" },
+        { "en": "Shall we schedule a short pilot next week?", "mr": "आपण पुढच्या आठवड्यात एक छोटा पायलट ठेवूया का?", "hi": "क्या हम अगले हफ्ते एक छोटा पायलट शुरू करें?" }
+      ]
+    },
+    {
+      "id": "rp_biz_nego_01",
+      "section": "roleplay",
+      "category": "Business Scenes",
+      "track": "Business Scenes",
+      "difficulty": "Advanced",
+      "memory_tier": "LONG",
+      "turn_range_hint": "18-22 turns",
+      "target_turns_min": 18,
+      "target_turns_max": 22,
+      "scenario_title": "Partnership & Deal Negotiation",
+      "subtitle": "Rajesh (Partner) · Negotiate scope, margins & timelines",
+      "persona": "Rajesh, a sharp B2B partner negotiating contract terms",
+      "voice": "Puck",
+      "user_goal": "Push back politely on an aggressive discount, propose a win-win milestone structure, and agree on terms",
+      "duration_hint": "7-9 min",
+      "is_coming_soon": false,
+      "opening_variations": [
+        "Start as Rajesh asking for a flat 25% discount right away if they sign an annual contract.",
+        "Start as Rajesh pushing for delivery in two weeks instead of four, while keeping the same budget."
+      ],
+      "target_phrases": [
+        { "en": "We can offer a better rate on an annual plan.", "mr": "वार्षिक करारावर आम्ही चांगला दर देऊ शकतो.", "hi": "वार्षिक प्लान पर हम बेहतर दर दे सकते हैं।" },
+        { "en": "Let's break this into two clear milestones.", "mr": "याचे आपण दोन टप्प्यांत विभाजन करूया.", "hi": "चलिए इसे दो स्पष्ट चरणों में बाँटते हैं।" },
+        { "en": "Does that work for both teams?", "mr": "हे दोन्ही टीम्ससाठी सोयीचे आहे का?", "hi": "क्या यह दोनों टीमों के लिए ठीक रहेगा?" }
+      ]
+    },
+    {
+      "id": "rp_biz_escalate_01",
+      "section": "roleplay",
+      "category": "Business Scenes",
+      "track": "Business Scenes",
+      "difficulty": "Advanced",
+      "memory_tier": "LONG",
+      "turn_range_hint": "18-22 turns",
+      "target_turns_min": 18,
+      "target_turns_max": 22,
+      "scenario_title": "Handling an Unhappy Client",
+      "subtitle": "Ananya (Key Client) · De-escalate, own the gap & rebuild trust",
+      "persona": "Ananya, a frustrated enterprise client whose launch was delayed",
+      "voice": "Kore",
+      "user_goal": "Acknowledge her frustration calmly, take ownership without excuses, offer a concrete recovery plan, and confirm check-ins",
+      "duration_hint": "7-9 min",
+      "is_coming_soon": false,
+      "opening_variations": [
+        "Start as Ananya visibly upset that yesterday's milestone was missed without prior warning.",
+        "Start as Ananya questioning whether she should pause the contract unless she sees a clear fix today."
+      ],
+      "target_phrases": [
+        { "en": "I completely understand your frustration.", "mr": "तुमची नाराजी मी पूर्णपणे समजू शकतो/शकते.", "hi": "मैं आपकी नाराज़गी पूरी तरह समझता/समझती हूँ।" },
+        { "en": "We take full responsibility for the delay.", "mr": "या विलंबाची आम्ही पूर्ण जबाबदारी घेतो.", "hi": "इस देरी की हम पूरी ज़िम्मेदारी लेते हैं।" },
+        { "en": "Here is our immediate recovery plan.", "mr": "आमची तात्काळ सुधारणा योजना अशी आहे.", "hi": "हमारी त्वरित रिकवरी योजना यह है।" }
+      ]
+    }
+  ]
+}
